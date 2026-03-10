@@ -1,0 +1,66 @@
+/**
+ * Shared user data — imported by both LoginPage and UsersPage.
+ * This is the single source of truth for test accounts.
+ */
+export const TEST_USERS = [
+  {
+    id: 1,
+    username: 'suraj',
+    password: 'suraj123',
+    full_name: 'Suraj Sahu',
+    role: 'Employee',
+    department: 'Engineering',
+    email: 'suraj@company.com',
+    is_active: true,
+  },
+  {
+    id: 2,
+    username: 'samikshya',
+    password: 'samikshya123',
+    full_name: 'Samikshya Parija',
+    role: 'Employee',
+    department: 'Finance',
+    email: 'samikshya@company.com',
+    is_active: true,
+  },
+  {
+    id: 3,
+    username: 'nishika',
+    password: 'nishika123',
+    full_name: 'Nishika Mouriya',
+    role: 'IT Staff',
+    department: 'IT',
+    email: 'nishika@company.com',
+    is_active: true,
+  },
+  {
+    id: 4,
+    username: 'piyush',
+    password: 'piyush123',
+    full_name: 'Piyush Gaurav',
+    role: 'IT Staff',
+    department: 'IT',
+    email: 'piyush@company.com',
+    is_active: true,
+  },
+  {
+    id: 6,
+    username: 'pritish',
+    password: 'pritish123',
+    full_name: 'Pritish Pradhan',
+    role: 'IT Staff',
+    department: 'IT',
+    email: 'pritish@company.com',
+    is_active: true,
+  },
+  {
+    id: 5,
+    username: 'admin',
+    password: 'admin123',
+    full_name: 'System Admin',
+    role: 'Admin',
+    department: 'IT',
+    email: 'admin@company.com',
+    is_active: true,
+  },
+];
